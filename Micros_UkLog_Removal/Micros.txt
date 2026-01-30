@@ -1,0 +1,1 @@
+List of Micros workstation by hostname each workstation on a seperate line
